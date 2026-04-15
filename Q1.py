@@ -8,10 +8,6 @@ def main():
 
     img = cv.imread(caminho, cv.IMREAD_GRAYSCALE)
 
-    if img is None:
-        print("Erro ao carregar a imagem. Caminho:", os.path.abspath(caminho))
-        return
-
     def q1A():
         cv.imshow("Imagem Original", img)
         cv.waitKey(0)
